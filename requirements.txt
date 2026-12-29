@@ -1,0 +1,14 @@
+# Traders and backtesting
+prosperity3bt
+numpy
+jsonpickle
+
+# Manual challenges and notebooks
+jupyter
+matplotlib
+pandas
+plotly
+scikit-learn
+scipy
+seaborn
+statsmodels
